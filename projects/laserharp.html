@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arduino-based Laserharp — Lisa Schneider</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Public+Sans:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/gallery.js" defer></script>
+</head>
+
+<body>
+  <nav class="site-nav">
+    <div class="container">
+      <a class="brand" href="../index.html">Lisa Schneider</a>
+      <ul>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Projects</a></li>
+        <li><a href="../index.html#publications">Publications</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="detail-hero">
+      <a class="back" href="../index.html#personal-projects">&lt;&lt; Back to personal projects</a>
+      <h1>Arduino-based Laserharp</h1>
+      <p class="subtitle">Personal project · End of high school</p>
+    </header>
+
+    <figure class="detail-cover">
+      <img src="../assets/img/projects/laserharp_case.jpeg" alt="Laserharp electronics in an acrylic case">
+    </figure>
+
+    <section class="detail-content">
+      <p>
+        This project I did at the end of my high school. So it is older and kinda irrelevant to what I do now.
+        But it was my first project in mechatronics and is what got me hooked on engineering.
+      </p>
+
+      <h2>Description</h2>
+      <p>
+        Design and construction of an Arduino-based laserharp. A laserharp is a fancier and cooler way than a piano
+        to control a synthesizer. It produces a tone whenever one of the laser beams is interrupted.
+      </p>
+      <p>
+        It uses a pulsing green laser and a galvanometer (high speed motor with attached mirror) to split the single
+        laser beam into an array of lasers. A photosensitive sensor is used to detect if a beam is interrupted and,
+        based on the timing, sends the corresponding note over a MIDI connector to a connected synthesizer.
+      </p>
+      <figure class="video">
+        <video src="../assets/img/projects/laserharp_video.mp4" controls playsinline preload="metadata"
+          poster="../assets/img/projects/laserharp_alone.jpeg"
+          style="display:block; width:100%; max-height:600px; background:#000;"></video>
+        <figcaption>Playing the laserharp</figcaption>
+      </figure>
+      <figure class="video">
+        <video src="../assets/img/projects/laserharp_holy_night.mp4" controls playsinline preload="metadata"
+          style="display:block; width:100%; max-height:600px; background:#000;"></video>
+        <figcaption>It can even be used for a festive performance during family christmas</figcaption>
+      </figure>
+      <p>
+        I'm currently working on an updated version with a proper PCB and more features...
+      </p>
+
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <figure><img src="../assets/img/projects/laserharp_alone.jpeg" alt="Laserharp beams fanning out in a dark room">
+          <figcaption>The laser beam array.</figcaption>
+        </figure>
+        <figure><img src="../assets/img/projects/laserharp_playing.jpeg" alt="Playing the laserharp">
+          <figcaption>Playing the laserharp.</figcaption>
+        </figure>
+        <figure><img src="../assets/img/projects/laserharp_case.jpeg" alt="Laserharp electronics in an acrylic case">
+          <figcaption>Electronics, laser and galvanometer in the acrylic case.</figcaption>
+        </figure>
+        <figure><img src="../assets/img/projects/laserharp_circuit.jpeg"
+            alt="Perfboard circuit next to the Arduino Uno">
+          <figcaption>Hand-soldered circuit board next to the Arduino Uno.</figcaption>
+        </figure>
+      </div>
+
+      <nav class="project-pager">
+        <a href="../index.html#projects">&lt;&lt; Engineering projects</a>
+        <a href="../index.html#personal-projects">All personal projects &gt;&gt;</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Lisa Schneider</div>
+  </footer>
+</body>
+
+</html>

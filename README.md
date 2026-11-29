@@ -5,12 +5,13 @@ Engineering portfolio of Lisa Schneider, served by GitHub Pages at https://laser
 Plain HTML + CSS + a little JavaScript — no build step.
 
 ```
-index.html                 About / Projects / Publications (single landing page)
+index.html                 About / Projects / Publications / Personal Projects (single landing page)
 projects/                  One detail page per project ("Detailed Description >>")
   snake-robot.html
   robot-competition.html
   z-bot.html
   solar-boat.html
+  laserharp.html
 assets/css/style.css       All styling
 assets/js/gallery.js       Image slider + full-screen zoom on the detail pages
 assets/img/profile.svg     Profile picture placeholder
