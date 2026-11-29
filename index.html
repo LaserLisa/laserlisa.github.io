@@ -39,11 +39,12 @@
 
       <div class="hero-about">
         <h1>About Me</h1>
-        <h2>Hello!</h2>
+        <h2 class="typing" data-text="Hello, I'm Lisa!" aria-label="Hello, I'm Lisa!"><span class="typed"
+            aria-hidden="true">Hello, I'm Lisa!</span><span class="caret" aria-hidden="true"></span></h2>
         <p>
-          I'm Lisa, a multidisciplinary robotics engineer with an MSc in Robotics from EPFL. I like to work close to the
+          I'm a multidisciplinary robotics engineer with an MSc in Robotics from EPFL. I like to work close to the
           hardware: from custom PCBs, embedded firmware, and mechanical design in CAD to control and experiments on the
-          real robot. I care about reliable, thought-through designs and haven't lost the sparkle in my eyes when
+          real robot. I care about reliable, thought-through designs and haven't lost the joy in my eyes when
           machines come to life.
         </p>
         <div class="button-row">
@@ -231,6 +232,28 @@
     <div class="container">© 2026 Lisa Schneider</div>
   </footer>
 
+  <script>
+    // Typewriter effect for the hero greeting
+    (() => {
+      const el = document.querySelector('.typing');
+      if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const text = el.dataset.text, out = el.querySelector('.typed');
+      const REPEAT_MS = 10000; // retype the greeting every 10 s
+      let i = 0;
+      const type = () => {
+        out.textContent = text.slice(0, ++i);
+        if (i < text.length) setTimeout(type, 70 + Math.random() * 90);
+        else setTimeout(erase, REPEAT_MS);
+      };
+      const erase = () => {
+        out.textContent = text.slice(0, --i);
+        if (i > 0) setTimeout(erase, 40);
+        else setTimeout(type, 500);
+      };
+      out.textContent = '';
+      setTimeout(type, 400);
+    })();
+  </script>
 </body>
 
 </html>

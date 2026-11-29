@@ -131,6 +131,17 @@ h1, h2, h3, h4 {
 .hero-about { padding: 26px 0 0 56px; }
 .hero-about h1 { font-size: clamp(2.4rem, 4vw, 3.3rem); margin-bottom: 52px; }
 .hero-about h2 { font-size: 1.7rem; margin-bottom: 28px; }
+.typing .caret {
+  display: inline-block;
+  width: 3px;
+  height: 1.1em;
+  margin-left: 3px;
+  vertical-align: -0.15em;
+  background: currentColor;
+  animation: caret-blink 1s steps(1) infinite;
+}
+@keyframes caret-blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .typing .caret { animation: none; } }
 .hero-about p  { font-size: 1.3rem; line-height: 1.5; margin: 0 0 48px; max-width: 700px; }
 
 .button-row { display: flex; flex-wrap: wrap; gap: 20px 42px; }
